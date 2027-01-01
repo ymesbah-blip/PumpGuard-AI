@@ -150,7 +150,7 @@ pytz==2026.6 ; python_full_version < '3.11'
     # via pandas
 pyyaml==6.0.5
     # via pre-commit
-ruff==0.16.9
+ruff==0.17.8
     # via pumpguard-ai (pyproject.toml)
 scikit-learn==1.7.2 ; python_full_version < '3.11'
     # via pumpguard-ai (pyproject.toml)
