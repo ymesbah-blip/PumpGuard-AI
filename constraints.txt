@@ -144,7 +144,7 @@ python-dateutil==4.0.0 ; python_full_version >= '3.11'
     # via
     #   matplotlib
     #   pandas
-python-discovery==1.9.15
+python-discovery==1.9.16
     # via virtualenv
 pytz==2026.6 ; python_full_version < '3.11'
     # via pandas
